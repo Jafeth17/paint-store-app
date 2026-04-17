@@ -1,56 +1,56 @@
 # Design System & Patterns - Paint Store Frontend
 
-## Paleta de colores
+## Color Palette
 
-- **Grises:** slate/zinc (fondos neutros, texto)
-- **Acento primario:** sky-500/600 (#0ea5e9)
-- **Acento secundario:** teal-500/600 (#14b8a6)
+- **Grays:** slate/zinc (neutral backgrounds, text)
+- **Primary accent:** sky-500/600 (#0ea5e9)
+- **Secondary accent:** teal-500/600 (#14b8a6)
 - **Error:** red-500/600
-- **Advertencia:** amber-500/600
+- **Warning:** amber-500/600
 
-## Tipografía
+## Typography
 
-- **Fuente:** Inter (Google Fonts)
-- **Alternativa:** DM Sans
-- Títulos: font-semibold
-- Cuerpo: font-normal
+- **Font:** Inter (Google Fonts)
+- **Alternative:** DM Sans
+- Headings: font-semibold
+- Body: font-normal
 
 ## Layout
 
-- **Sidebar:** colapsable en desktop, menú hamburguesa en móvil
-- **Header:** título de página
-- **Contenido:** padding generoso, cards con bordes sutiles
+- **Sidebar:** collapsible on desktop, hamburger menu on mobile
+- **Header:** page title
+- **Content:** generous padding, cards with subtle borders
 
-## Estructura de componentes
+## Component Structure
 
 ```
 components/
 ├── layout/     # Layout, Sidebar, Header
 ├── ui/         # Button, Input, Card, Table, Spinner
-└── formulas/   # TablaColorantes (específico)
+└── formulas/   # TablaColorantes (domain-specific)
 ```
 
-## Convenciones de nombres
+## Naming Conventions
 
-- **Archivos:** PascalCase para componentes (Productos.jsx), camelCase para utilidades
-- **Rutas:** /login, /, /productos, /productos/:id, /formulas, /formulas/:id, /inventario, /proveedores, /clientes, /cotizaciones, /ventas, /caja, /donaciones, /pedidos-compra, /transferencias, /categorias, /sucursales, /unidades-medida, /listas-precios
-- **API:** módulos en src/api/ con funciones que retornan `datos`
+- **Files:** PascalCase for components (Productos.jsx), camelCase for utilities
+- **Routes:** /login, /, /productos, /productos/:id, /formulas, /formulas/:id, /inventario, /proveedores, /clientes, /cotizaciones, /ventas, /caja, /donaciones, /pedidos-compra, /transferencias, /categorias, /sucursales, /unidades-medida, /listas-precios
+- **API:** modules in src/api/ with functions that return `datos`
 
-## Patrones de estado
+## State Patterns
 
 - **AuthContext:** usuario, token, loading, login(), logout()
-- **Páginas:** useState para datos, useEffect para fetch, loading y error locales
-- **Rutas protegidas:** ProtectedRoute redirige a /login si no hay token
+- **Pages:** useState for data, useEffect for fetching, local loading and error state
+- **Protected routes:** ProtectedRoute redirects to /login if no token
 
-## Moneda
+## Currency
 
-- **Formato:** Lempiras (L.). Usar `formatoLempiras(valor)` de `src/utils/formatoMoneda.js` para valores monetarios.
-- **Símbolo:** L. (no Q).
+- **Format:** Lempiras (L.). Use `formatoLempiras(valor)` from `src/utils/formatoMoneda.js` for monetary values.
+- **Symbol:** L.
 
-## Componentes UI
+## UI Components
 
 - **Button:** variant (primary, secondary, outline, ghost)
-- **Input:** label, error opcional
-- **Card:** title opcional, children
+- **Input:** label, optional error
+- **Card:** optional title, children
 - **Table:** columns (key, label, render?), data, onRowClick?, emptyMessage
-- **Spinner:** indicador de carga
+- **Spinner:** loading indicator
